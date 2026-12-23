@@ -1,0 +1,45 @@
+spring:
+  application:
+    name: claims-knowledge-hub
+  datasource:
+    url: ${DB_URL:jdbc:sqlite:./claims_hub.db}
+    driver-class-name: org.sqlite.JDBC
+    hikari:
+      connection-init-sql: PRAGMA foreign_keys=ON
+  jpa:
+    database-platform: org.hibernate.community.dialect.SQLiteDialect
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+  jackson:
+    default-property-inclusion: non_null
+server:
+  port: ${SERVER_PORT:8080}
+  error:
+    include-message: always
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+      cors:
+        allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:3000,http://localhost:5173}
+        allowed-methods: GET,OPTIONS
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+app:
+  cors:
+    allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:3000,http://localhost:5173}
+  claims-ai:
+    enabled: ${CLAIMS_LLM_ENABLED:false}
+    base-url: ${CLAIMS_LLM_API_BASE_URL:https://genailab.tcs.in/litellm}
+    api-key: ${CLAIMS_LLM_API_KEY:}
+    chat-model: ${CLAIMS_LLM_CHAT_MODEL:azure/genailab-maas-gpt-4.1-mini}
+    embedding-model: ${CLAIMS_LLM_EMBEDDING_MODEL:azure/genailab-maas-text-embedding-3-large}
+    connect-timeout: ${CLAIMS_LLM_CONNECT_TIMEOUT:5s}
+    read-timeout: ${CLAIMS_LLM_TIMEOUT:60s}
+    max-output-tokens: ${CLAIMS_LLM_MAX_OUTPUT_TOKENS:900}

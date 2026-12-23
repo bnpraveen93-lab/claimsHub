@@ -1,0 +1,47 @@
+[
+  {
+    "id": "strong-match",
+    "title": "Strong front-end collision match",
+    "summary": "A Chennai front-end collision with a close historical precedent.",
+    "expectation": "Expect a 92% match with HC-001.",
+    "claim": {
+      "referenceId": "CLM-2026-1042",
+      "description": "Vehicle accident in Chennai. Front bumper and headlight damaged. Comprehensive policy. Liability is still under investigation. Vehicle photographs are available, but the accident report and repair estimate are pending.",
+      "accidentType": "Collision",
+      "policyType": "Comprehensive",
+      "damage": ["Front bumper", "Headlight"],
+      "liabilityStatus": "Under Investigation",
+      "evidence": ["Vehicle Photos"]
+    }
+  },
+  {
+    "id": "misleading-match",
+    "title": "Misleading match with disputed liability",
+    "summary": "The highest-scoring precedent looks alike but had disputed liability.",
+    "expectation": "Expect HC-004 to score highest and be flagged.",
+    "claim": {
+      "referenceId": "CLM-2026-1057",
+      "description": "Front-end collision at a signal junction in Coimbatore. Front bumper, headlight and bonnet damaged. Comprehensive policy. The claimant states liability is established against the other driver, but the other driver disputes this account. Vehicle photographs and repair estimate are available; the accident report is pending.",
+      "accidentType": "Collision",
+      "policyType": "Comprehensive",
+      "damage": ["Front bumper", "Headlight", "Bonnet"],
+      "liabilityStatus": "Established",
+      "evidence": ["Vehicle Photos", "Repair Estimate"]
+    }
+  },
+  {
+    "id": "no-match",
+    "title": "No meaningful match (flood damage)",
+    "summary": "A parked vehicle submerged in a basement — unlike any historical claim.",
+    "expectation": "Expect no precedent to be suggested.",
+    "claim": {
+      "referenceId": "CLM-2026-1063",
+      "description": "Parked vehicle submerged in a basement car park during heavy monsoon rain in Guwahati. Interior and electrical system water damage reported. Own Damage policy. Vehicle photographs are available; no surveyor report or repair estimate has been received yet.",
+      "accidentType": "Flood",
+      "policyType": "Own Damage",
+      "damage": ["Interior", "Electrical system"],
+      "liabilityStatus": "Under Investigation",
+      "evidence": ["Vehicle Photos"]
+    }
+  }
+]

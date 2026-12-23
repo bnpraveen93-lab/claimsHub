@@ -1,0 +1,246 @@
+[
+  {
+    "id": "HC-001",
+    "dateOfLoss": "2025-03-14",
+    "location": "Chennai",
+    "vehicle": "Hatchback · 2021",
+    "accidentType": "Collision",
+    "circumstance": "Front-end impact",
+    "policyType": "Comprehensive",
+    "damage": ["Front bumper", "Headlight"],
+    "damageDescription": "Front bumper cracked and left headlight assembly broken after a low-speed front-end collision at a junction.",
+    "liabilityStatus": "Established",
+    "outcome": "Liability established against the third party",
+    "outcomeDetail": "The official accident report recorded that the third-party vehicle crossed on a red signal. Photographs were consistent with the reported impact. The file was passed to the adjuster for a standard repair assessment.",
+    "investigationDays": 9,
+    "contradictions": [],
+    "evidence": [
+      {
+        "ref": "PHOTO-001",
+        "type": "Vehicle Photos",
+        "finding": "Front bumper and headlight damage pattern is consistent with a low-speed front-end impact."
+      },
+      {
+        "ref": "REPORT-001",
+        "type": "Accident Report",
+        "finding": "Official accident report records the third party as at fault; liability was established from this document."
+      }
+    ],
+    "lessons": ["The official accident report was the decisive document for establishing liability."]
+  },
+  {
+    "id": "HC-002",
+    "dateOfLoss": "2025-01-22",
+    "location": "Bengaluru",
+    "vehicle": "Sedan · 2019",
+    "accidentType": "Collision",
+    "circumstance": "Rear-end impact",
+    "policyType": "Third Party",
+    "damage": ["Rear bumper", "Tail light"],
+    "damageDescription": "Rear bumper dented and right tail light shattered after being struck from behind in slow traffic.",
+    "liabilityStatus": "Established",
+    "outcome": "Liability established against the following vehicle",
+    "outcomeDetail": "The police report and photographs both showed a rear-end impact while the insured vehicle was stationary. No conflicting accounts were recorded.",
+    "investigationDays": 12,
+    "contradictions": [],
+    "evidence": [
+      {
+        "ref": "PHOTO-002",
+        "type": "Vehicle Photos",
+        "finding": "Rear bumper and tail light damage is consistent with a rear-end impact."
+      },
+      {
+        "ref": "POLICE-002",
+        "type": "Police Report",
+        "finding": "Police report confirms the insured vehicle was stationary when struck from behind."
+      }
+    ],
+    "lessons": ["Rear-end impacts with a police report were resolved quickly."]
+  },
+  {
+    "id": "HC-003",
+    "dateOfLoss": "2024-10-18",
+    "location": "Kochi",
+    "vehicle": "SUV · 2020",
+    "accidentType": "Flood",
+    "circumstance": "Driven through floodwater",
+    "policyType": "Comprehensive",
+    "damage": ["Engine", "Transmission"],
+    "damageDescription": "Engine and transmission damage from water ingress after the vehicle was driven through a flooded road.",
+    "liabilityStatus": "Not Applicable",
+    "outcome": "Cause of loss confirmed as water ingress while driving",
+    "outcomeDetail": "The surveyor's report confirmed water entered the engine while the vehicle was being driven. No third party was involved, so liability was not a factor in the investigation.",
+    "investigationDays": 21,
+    "contradictions": [],
+    "evidence": [
+      {
+        "ref": "PHOTO-003",
+        "type": "Vehicle Photos",
+        "finding": "Waterline marks on the engine bay show the depth of water the vehicle was driven through."
+      },
+      {
+        "ref": "SURVEY-003",
+        "type": "Survey Report",
+        "finding": "Surveyor confirms engine damage was caused by water ingress while the engine was running."
+      }
+    ],
+    "lessons": ["For flood losses, whether the vehicle was driven or parked changed the whole investigation."]
+  },
+  {
+    "id": "HC-004",
+    "dateOfLoss": "2025-02-03",
+    "location": "Chennai",
+    "vehicle": "Sedan · 2022",
+    "accidentType": "Collision",
+    "circumstance": "Front-end impact",
+    "policyType": "Comprehensive",
+    "damage": ["Front bumper", "Headlight", "Bonnet"],
+    "damageDescription": "Front bumper, right headlight and bonnet damaged in a front-end collision at an unsignalled crossing.",
+    "liabilityStatus": "Disputed",
+    "outcome": "Liability remained disputed; extended investigation",
+    "outcomeDetail": "Two witnesses gave opposing accounts of which vehicle had right of way and no official accident report was filed. The case needed an extended investigation and a senior adjuster review.",
+    "investigationDays": 47,
+    "contradictions": [
+      {
+        "label": "conflicting witness evidence",
+        "detail": "Two witness statements give opposing accounts of which vehicle had right of way.",
+        "ref": "WITNESS-004"
+      }
+    ],
+    "evidence": [
+      {
+        "ref": "PHOTO-004",
+        "type": "Vehicle Photos",
+        "finding": "Front bumper, headlight and bonnet damage is consistent with a front-end impact."
+      },
+      {
+        "ref": "WITNESS-004",
+        "type": "Witness Statement",
+        "finding": "Witness statements conflict on right of way, so liability could not be established."
+      }
+    ],
+    "lessons": ["Similar damage did not mean a similar case: liability turned on witness evidence, not on the vehicle."]
+  },
+  {
+    "id": "HC-005",
+    "dateOfLoss": "2024-12-09",
+    "location": "Mumbai",
+    "vehicle": "Hatchback · 2023",
+    "accidentType": "Theft",
+    "circumstance": "Vehicle stolen while parked",
+    "policyType": "Comprehensive",
+    "damage": [],
+    "damageDescription": "Vehicle stolen from on-street parking overnight and not recovered. No damage could be assessed.",
+    "liabilityStatus": "Not Applicable",
+    "outcome": "Theft confirmed by police report; vehicle not recovered",
+    "outcomeDetail": "The police report confirmed the theft and that the vehicle was untraced after the statutory waiting period. Both sets of keys were accounted for.",
+    "investigationDays": 34,
+    "contradictions": [],
+    "evidence": [
+      {
+        "ref": "POLICE-005",
+        "type": "Police Report",
+        "finding": "Police report confirms the theft was reported promptly and the vehicle remains untraced."
+      }
+    ],
+    "lessons": ["Theft investigations depended almost entirely on the police report."]
+  },
+  {
+    "id": "HC-006",
+    "dateOfLoss": "2024-08-27",
+    "location": "Hyderabad",
+    "vehicle": "Sedan · 2017",
+    "accidentType": "Fire",
+    "circumstance": "Engine bay fire",
+    "policyType": "Own Damage",
+    "damage": ["Engine", "Bonnet", "Electrical system"],
+    "damageDescription": "Engine bay fire damaged the engine, bonnet and wiring harness while the vehicle was parked after a journey.",
+    "liabilityStatus": "Not Applicable",
+    "outcome": "Cause identified as an electrical short circuit",
+    "outcomeDetail": "The fire service report attributed the fire to a short circuit in aftermarket wiring. Photographs matched the reported origin point.",
+    "investigationDays": 28,
+    "contradictions": [],
+    "evidence": [
+      {
+        "ref": "PHOTO-006",
+        "type": "Vehicle Photos",
+        "finding": "Burn pattern shows the fire started in the engine bay near the battery."
+      },
+      {
+        "ref": "FIRE-006",
+        "type": "Fire Report",
+        "finding": "Fire service report identifies an electrical short circuit as the cause."
+      }
+    ],
+    "lessons": ["Aftermarket modifications were relevant to the cause of loss."]
+  },
+  {
+    "id": "HC-007",
+    "dateOfLoss": "2025-04-02",
+    "location": "Pune",
+    "vehicle": "SUV · 2022",
+    "accidentType": "Collision",
+    "circumstance": "Side impact",
+    "policyType": "Own Damage",
+    "damage": ["Door", "Side mirror"],
+    "damageDescription": "Driver-side door scraped and side mirror broken against a gate pillar while reversing out of a driveway.",
+    "liabilityStatus": "Established",
+    "outcome": "Single-vehicle incident; no third party involved",
+    "outcomeDetail": "The insured reported a single-vehicle incident. Photographs and the repair estimate were consistent with each other and with the description.",
+    "investigationDays": 6,
+    "contradictions": [],
+    "evidence": [
+      {
+        "ref": "PHOTO-007",
+        "type": "Vehicle Photos",
+        "finding": "Door and mirror damage is consistent with contact against a fixed pillar."
+      },
+      {
+        "ref": "ESTIMATE-007",
+        "type": "Repair Estimate",
+        "finding": "Repair estimate lists only the door and mirror, matching the photographed damage."
+      }
+    ],
+    "lessons": ["When photographs and the estimate agree, the investigation is short."]
+  },
+  {
+    "id": "HC-008",
+    "dateOfLoss": "2024-11-15",
+    "location": "Delhi",
+    "vehicle": "Hatchback · 2018",
+    "accidentType": "Collision",
+    "circumstance": "Front-end impact",
+    "policyType": "Third Party",
+    "damage": ["Front bumper", "Grille"],
+    "damageDescription": "Front bumper and grille damaged in a front-end collision in heavy traffic.",
+    "liabilityStatus": "Disputed",
+    "outcome": "Liability disputed; estimate queried",
+    "outcomeDetail": "Both drivers blamed each other. The repair estimate listed parts that were not visibly damaged in the photographs and was sent back for clarification.",
+    "investigationDays": 39,
+    "contradictions": [
+      {
+        "label": "a repair estimate that did not match the photographed damage",
+        "detail": "The repair estimate lists radiator and bonnet work that is not visible in the vehicle photographs.",
+        "ref": "ESTIMATE-008"
+      }
+    ],
+    "evidence": [
+      {
+        "ref": "PHOTO-008",
+        "type": "Vehicle Photos",
+        "finding": "Photographs show damage limited to the front bumper and grille."
+      },
+      {
+        "ref": "ESTIMATE-008",
+        "type": "Repair Estimate",
+        "finding": "Repair estimate includes parts not visibly damaged in the photographs."
+      },
+      {
+        "ref": "POLICE-008",
+        "type": "Police Report",
+        "finding": "Police report records both drivers' accounts without assigning fault."
+      }
+    ],
+    "lessons": ["Estimates should be checked line by line against photographs."]
+  }
+]
